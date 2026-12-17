@@ -1,0 +1,6 @@
+KPI,Actual,Target,Unit,Status,Jenis,Periode
+On-Time Pickup Rate,72.23033109695767,90,%,Tidak Tercapai,Deskriptif,Seluruh data
+Average Pickup Response Time,221.55871427609557,15,Menit,Tidak Tercapai,Deskriptif,Seluruh data
+Late Pickup Rate,2.144432816863315,10,%,Tercapai,Deskriptif,Seluruh data
+Average Pickup Delay Duration,4.232662572794427,5,Menit,Tercapai,Deskriptif,Seluruh data
+Predicted Late Pickup Rate,16.456071264719377,10,%,Tidak Tercapai,Prediktif,Data testing
